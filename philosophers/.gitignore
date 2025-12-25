@@ -1,0 +1,11 @@
+section_11
+o.out
+*.o
+philo/*.o
+philo/obj
+philo/philo
+philo_bonus/*.o
+philo_bonus/obj
+philo_bonus/philo_bonus
+test
+.vscode
