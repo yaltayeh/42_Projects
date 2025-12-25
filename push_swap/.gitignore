@@ -1,0 +1,7 @@
+.vscode
+build
+*.a
+*.o
+imgui.ini
+push_swap
+checker_*
