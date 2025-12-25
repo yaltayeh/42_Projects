@@ -1,0 +1,5 @@
+*.env*
+srcs/requirements/mariadb/db_data/*
+
+*.DS_Store
+.vscode/
